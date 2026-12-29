@@ -1,0 +1,98 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #146c80;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background: #104c5c;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.hero {
+    background: #dceef2;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+section {
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.offers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.offer {
+    flex: 1;
+    min-width: 220px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.button, button {
+    display: inline-block;
+    background: #146c80;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+#formMessage {
+    color: green;
+}
+
+footer {
+    background: #104c5c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

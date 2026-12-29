@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TerraTrip - Biuro podróży</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>TerraTrip</h1>
+        <p>Odkrywaj świat razem z nami!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Strona główna</a>
+        <a href="#oferty">Oferty</a>
+        <a href="#onas">O nas</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h2>Twoja kolejna przygoda zaczyna się tutaj</h2>
+            <p>Odkryj najpiękniejsze miasta Europy.</p>
+            <a class="button" href="#oferty">Zobacz oferty</a>
+        </section>
+
+        
+<section id="oferty">
+    <h2>Nasze wycieczki</h2>
+
+    <div class="offers">
+
+        <article class="offer">
+            <h3>Rzym</h3>
+            <p>4 dni we Włoszech</p>
+            <p>Od 1299 zł</p>
+            <a class="button" href="rzym.html">Zobacz ofertę</a>
+        </article>
+
+        <article class="offer">
+            <h3>Barcelona</h3>
+            <p>5 dni w Hiszpanii</p>
+            <p>Od 1599 zł</p>
+            <a class="button" href="barcelona.html">Zobacz ofertę</a>
+        </article>
+
+        <article class="offer">
+            <h3>Paryż</h3>
+            <p>4 dni we Francji</p>
+            <p>Od 1499 zł</p>
+            <a class="button" href="paryz.html">Zobacz ofertę</a>
+        </article>
+
+    </div>
+</section>
+
+
+        <section id="onas">
+            <h2>O nas</h2>
+            <p>TerraTrip to fikcyjne biuro podróży oferujące
+                wycieczki do najpiękniejszych miast Europy.</p>
+        </section>
+
+        <section id="kontakt">
+            <h2>Skontaktuj się z nami</h2>
+
+            <p>Formularz demonstracyjny. Używaj wyłącznie danych testowych.</p>
+
+            <form id="contactForm">
+
+                <label for="name">Imię</label>
+                <input type="text" id="name" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" required>
+
+                <label for="message">Wiadomość</label>
+                <textarea id="message" required></textarea>
+
+                <button type="submit">Wyślij zapytanie testowe</button>
+
+            </form>
+
+            <p id="formMessage" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2027 TerraTrip</p>
+        <p>Strona demonstracyjna – projekt akademicki</p>
+    </footer>
+
+</body>
+</html>
